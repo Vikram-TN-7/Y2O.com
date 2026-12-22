@@ -1,4 +1,4 @@
-# NA Portfolio Wallet v2
+# Y2O Portfolio Wallet v2
 
 ## The file you edit
 **`data.js` is the editable content module.** It holds the website title and description, creator details, all eight social profiles, their handles, links, logos, descriptions, SEO fields and tags, the About section, menu labels and copyright text.
