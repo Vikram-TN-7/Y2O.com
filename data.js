@@ -172,14 +172,13 @@ window.SITE_DATA = {
     title: "About",
     subtitle: "The creator, the purpose, and the links.",
     paragraphs: [
-      "Y2O - இங்கு Knowledge விற்கப்படும்.",
-      "Warning❗: I may accidentally make you intelligent.\n*T&C apply",
-      "*தலா ஒரு Subscribe இலவசம்👇",
-      "👋🏼 Hello, I’m WealthVikram(WV). Welcome to Y2O.",
-      "*I give you clarity, and you think for yourself and make your own decisions based on that clarity.",
-      "🔹Y2O, வில்..\nSci-Tech, social awareness, unknown facts, current, money and business-related topic கிடைக்கும். Simple, Fun and No boring talk. No fake hype. Just clear knowledge with a smile.",
-      "🔸This knowledge isn't always taught in schools or shown on TV. It's reserved for You.",
-      "🔺more info~[it is a infotainment channel : Formally Y2K : Y2O - Y2K to Own.]"
+      "ThiruVikraman, also known as WealthVikram, is the founder of Y2O (Y2O Channel), a Tamil infotainment brand focused on science and technology, social awareness, unknown facts, current topics, money, and business.",
+      "Y2O stands for “Y2K to Ownership,” representing the brand’s move from its former name, Y2K, to Y2O.",
+      "Through Y2O, I share information in a simple and interesting way, making different topics easier to understand without unnecessary complexity or fake hype.",
+      "My aim is to provide clear information that helps viewers learn about topics they may not usually come across in school or everyday media.",
+      "Y2O brings together knowledge, technology, facts, and business-related topics for Tamil-speaking audiences who want to explore new ideas and understand the world around them.",
+      "I believe in giving viewers clarity so they can think independently and make their own decisions.",
+      "You can follow Y2O across its official social media platforms for content, updates, and more information."
     ],
     facts: [
       { label: "Creator", value: "ThiruVikraman" },
@@ -188,6 +187,28 @@ window.SITE_DATA = {
       { label: "Main topics", value: "Sci-Tech, social awareness, unknown facts, money and business" },
       { label: "Contact", value: "y2kcreators.group@gmail.com" }
     ]
+  },
+  privacy: {
+    title: "Privacy Policy",
+    lastUpdated: "December 22, 2026",
+    sections: [
+      { title: "1. Information Collection", paragraphs: ["Y2O.com does not ask visitors to provide personal information. We do not operate user accounts, contact forms, or data-submission features. We do not intentionally collect personal information from visitors.", "However, our hosting provider may automatically process basic technical information, such as IP addresses and access logs, to deliver and secure the website."] },
+      { title: "2. Third-Party Links", paragraphs: ["This website contains links to our official social media profiles, including YouTube, Instagram, Telegram, and WhatsApp.", "When you click a link, you will be redirected to a third-party platform. Those platforms operate independently and may collect information according to their own privacy policies. We do not control their data practices."] },
+      { title: "3. Cookies and Tracking", paragraphs: ["We do not intentionally use cookies, analytics, or tracking tools to monitor visitors. However, our hosting provider or linked third-party platforms may use their own technologies."] },
+      { title: "4. Data Security", paragraphs: ["We aim to keep Y2O.com simple and secure. However, no website can guarantee complete security for all internet communications."] },
+      { title: "5. Changes to This Policy", paragraphs: ["We may update this Privacy Policy if our website features or practices change. Updates will be published on this page."] },
+      { title: "6. Contact", paragraphs: ["For questions about this Privacy Policy, contact:", "Email: y2kcreators.group@gmail.com", "Website: Y2O.com"] }
+    ],
+    closing: "Y2O — Learn What Others Miss."
+  },
+  creatorNames: {
+    title: "Creator Names",
+    subtitle: "Names and brands used for Y2O.",
+    names: ["Y2O", "Y2O Channel", "The Y2O", "Y2K", "Y2K Channel", "Y2K to Ownership", "WealthVikram", "Wealth Vikram", "WV", "ThiruVikraman", "Y2O.com"]
+  },
+  copyright: {
+    title: "Copyright",
+    text: "© 2026 ThiruVikraman (Y2O). All rights reserved."
   },
   menu: [
     { label: "About / About us", target: "#about" },
