@@ -6,6 +6,7 @@ window.SITE_DATA = {
   site: {
     name: "Y2O.com",
     shortMark: "Y2O",
+    logoImage: "assets/y2o-logo.png",
     url: "https://y2o-in.netlify.app/",
     title: "Y2O.com | WealthVikram (WV) — Learn What Others Miss",
     description: "Official creator profile for Y2O (Y2K to Own) by ThiruVikraman, alias WealthVikram (WV). Tamil infotainment on sci-tech, social awareness, unknown facts, money and business. Official social links and channel details.",
