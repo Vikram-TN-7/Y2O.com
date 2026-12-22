@@ -42,7 +42,7 @@ window.SITE_DATA = {
       handle: "@TheY2O",
       profileName: "Y2O",
       url: "https://www.youtube.com/channel/UCwFoz35YlW6DLy4GtT0NCMA",
-      logo: "assets/y2o-logo.png",
+      logo: "Y2O",
       description: "Y2O - Tamil infotainment on sci-tech, social awareness, unknown facts, current affairs, money, and business.",
       seoTitle: "Y2O Channel",
       seoDescription: "Official Y2O Tamil infotainment channel covering science, technology, social awareness, unknown facts, current affairs, money, and business.",
