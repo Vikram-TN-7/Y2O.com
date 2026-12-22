@@ -4,23 +4,23 @@
 */
 window.SITE_DATA = {
   site: {
-    name: "NA Portfolio Wallet", shortMark: "NA", url: "",
-    title: "NA Portfolio Wallet | Wealth Vikram",
+    name: "Y2O.com", shortMark: "Y2O", url: "",
+    title: "Y2O.com | Wealth Vikram",
     description: "Official creator profile, social links, channel descriptions, and public information for Wealth Vikram.",
-    keywords: ["Wealth Vikram","NA Portfolio Wallet","creator profile","official social links"],
+    keywords: ["Wealth Vikram","Y2O.com","creator profile","official social links"],
     heroTitle: "One creator.<br>Every platform.",
     heroDescription: "A central home for creator information, official social links, and platform details. Names, handles, and links marked NA will be updated when confirmed."
   },
   creator: {
-    name: "Wealth Vikram", brandName: "NA", role: "Content creator",
-    location: "NA", publicEmail: "NA",
-    shortBio: "NA — add a short public creator biography here.",
+    name: "Wealth Vikram", brandName: "Y2O", role: "Content creator",
+    location: "TN", publicEmail: "y2kcreators.group@gmail.com",
+    shortBio: "Y2O — Knoledge for sale.",
     longerBio: "NA — add your creator story, interests, projects, and public achievements here.",
-    topics: ["NA"],
+    topics: [""],
     websitePurpose: "A central directory for the creator's official social profiles and public channel information."
   },
   platforms: [
-    {id:"youtube",name:"YouTube",short:"Video channel",handle:"NA",profileName:"NA",url:"",logo:"",description:"NA — add the YouTube channel description here.",seoTitle:"NA — YouTube channel title",seoDescription:"NA — write an accurate channel description.",tags:["NA"],accent:"#e62117",soft:"#fff0ef",buttonText:"Subscribe",icon:"youtube"},
+    {id:"youtube",name:"YouTube",short:"Video channel",handle:"TheY2O",profileName:"Y2O",url:"www.youtube.com/@TheY2O",logo:"",description:"NA — add the YouTube channel description here.",seoTitle:"NA — YouTube channel title",seoDescription:"NA — write an accurate channel description.",tags:["NA"],accent:"#e62117",soft:"#fff0ef",buttonText:"Subscribe",icon:"youtube"},
     {id:"instagram",name:"Instagram",short:"Photo & short-form",handle:"NA",profileName:"NA",url:"",logo:"",description:"NA — add the Instagram profile bio here.",seoTitle:"NA — Instagram profile",seoDescription:"NA — describe the profile accurately.",tags:["NA"],accent:"#c13584",soft:"#fff0f7",buttonText:"Follow on Instagram",icon:"instagram"},
     {id:"facebook",name:"Facebook",short:"Page & community",handle:"NA",profileName:"NA",url:"",logo:"",description:"NA — add the Facebook page description here.",seoTitle:"NA — Facebook page",seoDescription:"NA — describe the page accurately.",tags:["NA"],accent:"#1877f2",soft:"#eef5ff",buttonText:"Follow on Facebook",icon:"facebook"},
     {id:"threads",name:"Threads",short:"Public conversations",handle:"NA",profileName:"NA",url:"",logo:"",description:"NA — add the Threads profile bio here.",seoTitle:"NA — Threads profile",seoDescription:"NA — describe the profile accurately.",tags:["NA"],accent:"#111111",soft:"#f0f0f0",buttonText:"Follow on Threads",icon:"threads"},
