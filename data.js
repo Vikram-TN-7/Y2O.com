@@ -16,6 +16,9 @@ window.SITE_DATA = {
       "social awareness in Tamil", "money and business in Tamil",
       "Learn What Others Miss", "WV", "Y2O.com"
     ],
+    bannerEyebrow: "Y2O",
+    bannerTitle: "Learn What Others Miss",
+    bannerSubtitle: "Tamil infotainment for curious minds",
     heroTitle: "One creator.<br>Every platform.",
     heroDescription: "Y2O — Learn What Others Miss. A central home for official creator information, social links, and platform details. Names, handles, and links marked NA will be updated when confirmed."
   },
