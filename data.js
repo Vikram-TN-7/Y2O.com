@@ -37,8 +37,8 @@ window.SITE_DATA = {
   platforms: [
     {
       id: "youtube",
-      name: "Y2O",
-      short: "Youtube channel",
+      name: "YouTube",
+      short: "Y2O channel",
       handle: "@TheY2O",
       profileName: "Y2O",
       url: "https://www.youtube.com/channel/UCwFoz35YlW6DLy4GtT0NCMA",
@@ -105,7 +105,7 @@ window.SITE_DATA = {
     },
     {
       id: "x",
-      name: "Y2O",
+      name: "X",
       short: "Posts & updates",
       handle: "@TheY2O",
       profileName: "Y2O",
@@ -122,7 +122,7 @@ window.SITE_DATA = {
     },
     {
       id: "telegram",
-      name: "Telegram Channel",
+      name: "Telegram",
       short: "Channel updates",
       handle: "@TheY2O",
       profileName: "Y2O",
@@ -139,7 +139,7 @@ window.SITE_DATA = {
     },
     {
       id: "whatsapp",
-      name: "WhatsApp Channel",
+      name: "WhatsApp",
       short: "Channel updates",
       handle: "NA",
       profileName: "Y2O",
