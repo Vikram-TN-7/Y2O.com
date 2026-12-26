@@ -74,12 +74,16 @@ window.SITE_DATA = {
       name: "Facebook",
       short: "Page & community",
       handle: "NA",
-      profileName: "NA",
-      url: "",
+      profileName: "Y2O",
+      url: "https://www.facebook.com/profile.php?id=61596837508016",
+      urls: [
+        "https://www.facebook.com/profile.php?id=61596837508016",
+        "https://www.fb.com/l/6lp1kJRRR"
+      ],
       logo: "",
-      description: "NA — Facebook page details not yet provided.",
-      seoTitle: "NA — Facebook page",
-      seoDescription: "NA — Facebook page details not yet provided.",
+      description: "Follow Y2O on Facebook for content, updates, and announcements.",
+      seoTitle: "Y2O on Facebook",
+      seoDescription: "Follow the Y2O Facebook profile for content and updates.",
       tags: ["Y2O", "Y2O Channel", "Y2O Tamil", "WealthVikram", "WealthVikram Tamil", "Vikram in Tamil", "Y2K to Ownership", "Y2O tech", "Y2O wealth", "TheY2O"],
       accent: "#1877f2",
       soft: "#eef5ff",
@@ -158,13 +162,13 @@ window.SITE_DATA = {
       id: "linkedin",
       name: "LinkedIn",
       short: "Professional profile",
-      handle: "NA",
-      profileName: "NA",
-      url: "",
+      handle: "@TheY2O",
+      profileName: "Thiru Vikraman",
+      url: "https://www.linkedin.com/in/they2o?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       logo: "",
-      description: "NA — LinkedIn profile details not yet provided.",
-      seoTitle: "NA — LinkedIn profile",
-      seoDescription: "NA — LinkedIn profile details not yet provided.",
+      description: "Thiru Vikraman (@TheY2O), founder of Y2O.",
+      seoTitle: "Thiru Vikraman (@TheY2O) on LinkedIn",
+      seoDescription: "Connect with Thiru Vikraman, founder of Y2O, on LinkedIn.",
       tags: ["Y2O", "Y2O Channel", "Y2O Tamil", "WealthVikram", "WealthVikram Tamil", "Vikram in Tamil", "Y2K to Ownership", "Y2O tech", "Y2O wealth", "TheY2O"],
       accent: "#0a66c2",
       soft: "#edf6ff",
@@ -197,7 +201,7 @@ window.SITE_DATA = {
     lastUpdated: "December 22, 2026",
     sections: [
       { title: "1. Information Collection", paragraphs: ["Y2O.com does not ask visitors to provide personal information. We do not operate user accounts, contact forms, or data-submission features. We do not intentionally collect personal information from visitors.", "However, our hosting provider may automatically process basic technical information, such as IP addresses and access logs, to deliver and secure the website."] },
-      { title: "2. Third-Party Links", paragraphs: ["This website contains links to our official social media profiles, including YouTube, Instagram, Telegram, and WhatsApp.", "When you click a link, you will be redirected to a third-party platform. Those platforms operate independently and may collect information according to their own privacy policies. We do not control their data practices."] },
+      { title: "2. Third-Party Links", paragraphs: ["This website contains links to our social media profiles, including YouTube, Instagram, Facebook, Threads, X, Telegram, WhatsApp, and LinkedIn.", "When you click a link, you will be redirected to a third-party platform. Those platforms operate independently and may collect information according to their own privacy policies. We do not control their data practices."] },
       { title: "3. Cookies and Tracking", paragraphs: ["We do not intentionally use cookies, analytics, or tracking tools to monitor visitors. However, our hosting provider or linked third-party platforms may use their own technologies."] },
       { title: "4. Data Security", paragraphs: ["We aim to keep Y2O.com simple and secure. However, no website can guarantee complete security for all internet communications."] },
       { title: "5. Changes to This Policy", paragraphs: ["We may update this Privacy Policy if our website features or practices change. Updates will be published on this page."] },
@@ -215,6 +219,15 @@ window.SITE_DATA = {
     text: "© 2026 ThiruVikraman (Y2O). All rights reserved."
   },
   settings: {
+    y2kWebsite: {
+      label: "Y2K Channel Website",
+      url: "https://y2kchannel.netlify.app"
+    },
+    founder: {
+      name: "ThiruVikraman",
+      aliases: ["Y2O Vikram", "Y2O Thiruvikraman"],
+      role: "Founder of Y2O"
+    },
     tags: [
       "#Y2O", "#Y20", "#Y2Ochannel", "#Y2OchannelTamil", "#Y2OchannelWealthVikram",
       "#Y2Owealthvikram", "#Y2Ovikram", "#WealthVikram", "#WealthvikramTamil",
